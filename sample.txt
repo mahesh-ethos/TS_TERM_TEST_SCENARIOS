@@ -1,1 +1,8 @@
-Sample text
+Scenario: Declined due to UW Decline the Policy (Reason)
+
+Expected Result:
+- The policy status is updated to "Declined" immediately after the UW decision.
+- The underwriting decline reason is saved and shown in policy details/history.
+- A decline email is sent to the intended recipient(s) with the decline reason.
+- Policy issuance and further processing steps are stopped for this policy.
+- The action is recorded in the audit trail with timestamp and decision source.
